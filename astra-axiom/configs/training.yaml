@@ -1,0 +1,37 @@
+experiment:
+  name: axiom-sft-feasibility
+  seed: 42
+  output_dir: outputs/axiom-sft-feasibility
+
+hardware:
+  free_gpu_only: true
+  require_cuda: false
+  minimum_free_vram_gb_for_experiment: 20
+  # This is a conservative experiment gate, not a guarantee that 27B QLoRA
+  # will fit. Measure actual peak memory and sequence-length behavior.
+
+training:
+  stage: sft
+  method: qlora
+  load_in_4bit: true
+  lora_r: 16
+  lora_alpha: 32
+  lora_dropout: 0.05
+  learning_rate: 0.0001
+  per_device_train_batch_size: 1
+  gradient_accumulation_steps: 8
+  max_seq_length: 2048
+  num_train_epochs: 1
+  gradient_checkpointing: true
+  bf16: true
+  fp16: false
+
+data:
+  train_file: datasets/processed/train.jsonl
+  validation_file: datasets/processed/validation.jsonl
+  max_samples: null
+
+safety:
+  execute_model_generated_code: false
+  require_dataset_license_manifest: true
+  prohibit_eval_contamination: true

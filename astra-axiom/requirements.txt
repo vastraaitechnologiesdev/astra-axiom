@@ -1,0 +1,11 @@
+# Core foundation tools; install PyTorch separately for the target CUDA runtime.
+PyYAML>=6.0.2
+psutil>=6.1.0
+pytest>=8.3.0
+jsonlines>=4.0.0
+huggingface_hub>=0.27.0
+transformers>=4.48.0
+datasets>=3.2.0
+peft>=0.14.0
+trl>=0.14.0
+accelerate>=1.2.0

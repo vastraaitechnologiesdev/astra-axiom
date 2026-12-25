@@ -1,0 +1,26 @@
+project:
+  name: Astra Axiom
+  organization: V Astra AI Technologies
+  tagline: The Intelligence Engine
+
+model:
+  candidate_id: Qwen/Qwen3.5-27B
+  family: Qwen
+  parameter_class: 27B
+  architecture: dense
+  trust_remote_code: false
+  revision: main
+  # Verify the current official model card, license, architecture support,
+  # tokenizer, chat template, and runtime compatibility before downloading.
+  license_review_required: true
+
+capabilities:
+  - coding
+  - reasoning
+  - mathematics
+  - repository_understanding
+
+policy:
+  benchmark_claims_require_reproducible_reports: true
+  training_data_must_exclude_eval_sets: true
+  code_execution_requires_isolated_sandbox: true

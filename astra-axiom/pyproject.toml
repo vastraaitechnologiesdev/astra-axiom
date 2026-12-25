@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "astra-axiom"
+version = "0.1.0"
+description = "Foundation and evaluation tooling for the Astra Axiom coding and reasoning model."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "Apache-2.0"}
+authors = [{name = "V Astra AI Technologies"}]
+dependencies = ["PyYAML>=6.0.2", "psutil>=6.1.0"]
+
+[tool.setuptools]
+packages = ["astra_axiom"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

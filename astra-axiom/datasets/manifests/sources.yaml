@@ -1,0 +1,10 @@
+sources: []
+# Add sources only after reviewing their actual license and terms.
+# Example structure:
+# - name: example-dataset
+#   url: https://example.org/dataset
+#   revision: pinned-version-or-commit
+#   license: reviewed-license-identifier
+#   permitted_use: research-and-training
+#   collected_at: YYYY-MM-DD
+#   notes: "Document filtering, attribution, and redistribution constraints."
